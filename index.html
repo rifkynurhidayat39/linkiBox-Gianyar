@@ -1,0 +1,64 @@
+<!DOCTYPE html>  <html lang="id">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<meta name="theme-color" content="#080808">  
+<title>iBox Gianyar | Pilih Transaksi</title>  
+<link rel="preconnect" href="https://fonts.googleapis.com">  
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">  
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">  
+<style>  
+:root{--bg:#080808;--panel:#151515;--line:#292929;--muted:#929298;--blue:#2997ff;--green:#35d68a}  
+*{margin:0;padding:0;box-sizing:border-box}  
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:#f5f5f7;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:28px 20px;overflow-x:hidden}  
+body:before{content:"";position:fixed;width:380px;height:380px;left:50%;top:-250px;transform:translateX(-50%);background:rgba(41,151,255,.12);filter:blur(100px);pointer-events:none}  
+.container{position:relative;width:100%;max-width:410px;text-align:center;animation:appear .7s ease both}  
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}  
+.logo{width:76px;height:76px;margin:0 auto 19px;border:1px solid #303034;border-radius:23px;background:linear-gradient(145deg,#202024,#111);display:grid;place-items:center;box-shadow:0 12px 35px #0008}  
+.logo i{font-size:37px;color:#f5f5f7}  
+.brand{font-size:28px;font-weight:800;letter-spacing:-1.4px}.brand span{color:var(--blue)}  
+.location{margin-top:8px;color:#85858c;font-size:10px;letter-spacing:2.1px;text-transform:uppercase}  
+.divider{height:3px;width:42px;border-radius:9px;background:var(--blue);margin:27px auto 29px}  
+.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:12px}  
+h1{font-size:27px;line-height:1.28;letter-spacing:-1.1px;font-weight:750}  
+.description{max-width:320px;margin:13px auto 29px;color:var(--muted);font-size:13px;line-height:1.75}  
+.options{display:grid;gap:13px}  
+.option{display:flex;align-items:center;gap:16px;padding:19px 18px;text-align:left;text-decoration:none;color:#f5f5f7;background:linear-gradient(145deg,#191919,#121212);border:1px solid var(--line);border-radius:19px;transition:transform .22s,border-color .22s,background .22s;box-shadow:0 8px 24px #0003}  
+.option:hover{transform:translateY(-3px);border-color:#45454b;background:#1d1d20}  
+.option-icon{width:52px;height:52px;flex:0 0 52px;border-radius:16px;display:grid;place-items:center;background:#102943;color:var(--blue);font-size:21px}  
+.cash .option-icon{background:#142b21;color:var(--green)}  
+.option-info{flex:1;min-width:0}.option-info h2{font-size:14px;letter-spacing:.25px;font-weight:750;margin-bottom:6px}.option-info p{font-size:11px;line-height:1.5;color:#929298}  
+.arrow{color:#777;font-size:13px}  
+.note{margin-top:22px;padding:12px 14px;border:1px solid #242424;border-radius:13px;color:#85858c;font-size:10px;line-height:1.6}  
+.note i{color:var(--blue);margin-right:6px}  
+.footer{margin-top:29px;color:#626269;font-size:10px;line-height:1.9}.footer strong{color:#aaa;font-weight:600}  
+@media(max-width:360px){h1{font-size:24px}.option{padding:16px 14px}.brand{font-size:25px}}  
+</style>  
+</head>  
+<body>  
+<main class="container">  
+  <div class="logo" aria-label="Logo Apple"><i class="fa-brands fa-apple"></i></div>  
+  <div class="brand">iBox <span>Gianyar</span></div>  
+  <div class="location">Your Apple Shopping Destination</div>  
+  <div class="divider"></div>  
+  <div class="eyebrow">Welcome to iBox Gianyar</div>  
+  <h1>Mau Transaksi<br> dengan Cara Apa?</h1>  
+  <p class="description">Pilih metode pembelian yang kamu inginkan. Tim kami siap membantu kebutuhan Apple kamu.</p>  
+  <section class="options" aria-label="Pilih metode transaksi">  
+    <a class="option credit" href="https://wa.me/62895410785561?text=Halo%20iBox%20Gianyar%2C%20saya%20ingin%20bertanya%20mengenai%20pembelian%20secara%20kredit." target="_blank" rel="noopener noreferrer">  
+      <div class="option-icon"><i class="fa-regular fa-credit-card"></i></div>  
+      <div class="option-info"><h2>PEMBELIAN KREDIT</h2><p>Konsultasi cicilan dan pembayaran</p></div>  
+      <i class="fa-solid fa-chevron-right arrow"></i>  
+    </a>  
+    <a class="option cash" href="https://wa.me/6287847333231?text=Halo%20iBox%20Gianyar%2C%20saya%20ingin%20bertanya%20mengenai%20pembelian%20secara%20cash." target="_blank" rel="noopener noreferrer">  
+      <div class="option-icon"><i class="fa-solid fa-wallet"></i></div>  
+      <div class="option-info"><h2>PEMBELIAN CASH</h2><p>Konsultasi harga dan ketersediaan produk</p></div>  
+      <i class="fa-solid fa-chevron-right arrow"></i>  
+    </a>  
+  </section>  
+  <div class="note"><i class="fa-brands fa-whatsapp"></i> Pilih salah satu metode di atas untuk terhubung langsung dengan tim kami melalui WhatsApp.</div>  
+  <footer class="footer"><strong>iBox Gianyar</strong><br>Discover. Experience. Enjoy.<br>© 2026</footer>  
+</main>  
+</body>  
+</html>  
